@@ -1,0 +1,4 @@
+build/
+python/color_images/
+python/depth_images/
+data/
